@@ -59,7 +59,7 @@ This was a case study I completed as part of the **[WBS Coding School](https://g
 | Question | Answer |
 |---|---|
 | **1. What was the click-through rate for each version?** | A **2.02%**, B **1.14%**, C **2.12%**, D **0.76%**. |
-| **2. Is the difference between versions real or just chance?** | Real. Chi-square test: p ≈ 2.7 × 10⁻⁴⁸. The CTR depends on the version. |
+| **2. Is the difference between versions real or just chance?** | Real. Chi-square test: p ≈ 2.7 × 10⁻⁴⁸. <br>The CTR depends on the version. |
 | **3. Which versions differ from each other?** | All pairs except **A vs C** (pairwise chi-square tests, Bonferroni α = 0.0083). White beats red, and red SHOP NOW beats red SEE DEALS. |
 | **4. Do the results seem conclusive?** | Partly. White vs red is very clear. A vs C is not: the ~5% gap is much smaller than the 20% effect the test was designed to detect. |
 | **5. Which version is the winner?** | **Version A** (white SHOP NOW). It ties with C on CTR, but has a much lower drop-off rate. |
@@ -68,7 +68,7 @@ This was a case study I completed as part of the **[WBS Coding School](https://g
 
 | Step | What happens | Result |
 |---|---|---|
-| 1. Hypotheses | H₀: all versions have the same CTR. Hₐ: at least one version differs. | |
+| 1. Hypotheses | H₀: all versions have the same CTR. <br>Hₐ: at least one version differs. | |
 | 2. Significance level | α = 0.05 (95% confidence) | |
 | 3. Collect the data | A function pulls the button clicks and the visit count from each CSV and builds a contingency table (clicks and non-clicks per version) | 4 versions · 100,182 visits |
 | 4. Chi-square test | `scipy.stats.chi2_contingency` on the 2 × 4 table | χ² = 224.0 · df = 3 · p ≈ 2.7 × 10⁻⁴⁸ |
