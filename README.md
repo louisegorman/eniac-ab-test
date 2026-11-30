@@ -1,5 +1,7 @@
 # Which Homepage Button Should Eniac Use? A Python A/B Test Analysis
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/louisegorman/eniac-ab-test/blob/main/eniac_ab_test.ipynb)
+
 ## 🎯 Project Overview
 
 This was a case study I completed as part of the **[WBS Coding School](https://github.com/WBSCodingSchool) Data Analytics Bootcamp**.
@@ -39,6 +41,13 @@ This was a case study I completed as part of the **[WBS Coding School](https://g
 
 
 ## 🚀 Key Findings
+
+| Version | Button | Visits | Clicks | CTR | Compared with A (post-hoc test) |
+|---|---|---:|---:|---:|---|
+| **A** (control) | White "SHOP NOW" | 25,326 | 512 | **2.02%** | — |
+| **B** | Red "SHOP NOW" | 24,747 | 281 | 1.14% | Significantly worse (p ≈ 2.7 × 10⁻¹⁵) |
+| **C** | White "SEE DEALS" | 24,876 | 527 | **2.12%** | No significant difference (p = 0.46) |
+| **D** | Red "SEE DEALS" | 25,233 | 193 | 0.76% | Significantly worse (p ≈ 3.1 × 10⁻³³) |
 
 - **The button version changes the click rate.** Chi-square test: χ² = **224.0**, p ≈ **2.7 × 10⁻⁴⁸**, far below α = 0.05.
 - **Colour has the big effect.** White buttons get **~2%** CTR. Red buttons get **1.14%** (B) and **0.76%** (D): **44% and 62% fewer clicks** than the current button.
