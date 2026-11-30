@@ -36,7 +36,7 @@ This was a case study I completed as part of the **[WBS Coding School](https://g
 - **Significance level:** α = 0.05. For the 6 pairwise tests, I used a **Bonferroni-adjusted α of 0.0083**.
 - The test was planned with a **20% minimum detectable effect** and 80% power. It can't reliably detect smaller differences.
 - **Drop-off rate and homepage-return rate** were only available as charts, so the values are **read by eye** and approximate. There is no data for version B (a tracking error).
-- The snapshot for version A says "created 2021-09-14", while B–D say "2021-10-27". It's worth checking that all versions ran in the same period.
+
 
 ## 🚀 Key Findings
 
